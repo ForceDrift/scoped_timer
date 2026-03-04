@@ -1,0 +1,3 @@
+
+CompileFlags:
+  QueryDriver: /usr/bin/g++-*, /usr/bin/clang++-* # Or your specific compiler path
